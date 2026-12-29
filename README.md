@@ -1,16 +1,13 @@
-## Hi there 👋
+# mid2A
 
-<!--
-**mid2A/mid2A** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ブラウザーで遊べる小さなゲームを、個人で作っています。
 
-Here are some ideas to get you started:
+## 作っているもの
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| KODAMA(仮題) | 二の島 |
+|---|---|
+| <img src="images/kodama.jpg" width="400" alt="KODAMAのタイトル画面。月夜の森の枝に、4色の木の板がさがっている"> | <img src="images/ninoshima.jpg" width="400" alt="二の島のタイトル画面。灯台の光が夜の海を照らしている"> |
+| **音とリズムの記憶ゲーム。** 木の板が鳴る順番と間の長さを覚えて、こだまのように返す。進むほど夜が明ける | **2人用のボードゲーム。** 光が届くマスに石を置き、2番目に大きい島の広さを競う。4人のCPUと対戦できる |
+| 第3版が完成(非公開) | 遊べる版が完成(非公開) |
+
+公開した作品には、ここに遊べるリンクを付けます。
